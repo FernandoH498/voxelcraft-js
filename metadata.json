@@ -1,0 +1,5 @@
+{
+  "name": "VoxelCraft JS - Senior Voxel Engine",
+  "description": "A high-performance Minecraft-inspired voxel sandbox engine featuring procedural terrain generation, chunk-based rendering with hidden face culling, infinite worlds with biomes, inventory system, and advanced crafting/smelting mechanics.",
+  "requestFramePermissions": []
+}
